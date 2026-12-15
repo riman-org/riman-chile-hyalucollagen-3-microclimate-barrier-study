@@ -856,5 +856,9 @@
       ],
       "conclusion": "Cette étude confirme que le complexe Hyalucollagen-3 de RIMAN Skincare offre une protection barrière supérieure dans les microclimats côtiers et frais du Chili, comme en témoigne un score Top-2-Box de 73,5 % pour l'occlusivité à Valparaíso. Cependant, le NPS négatif (-19,0) signale une déconnexion critique entre l'efficacité clinique et la perception des consommateurs, largement entraînée par les contraintes de temps et la demande de résultats visibles immédiats. Les recommandations stratégiques incluent l'intensification des campagnes éducatives sur les bénéfices spécifiques de structuration cutanée de la combinaison INCI par rapport à l'hydratation générique, la mise en œuvre de fonds publicitaires coopératifs robustes pour les canaux B2B, et la clarification de l'architecture de marque pour éliminer la confusion avec les gammes de produits non liées. Traiter ces facteurs est essentiel pour améliorer la pénétration du marché et les taux de recommandation dans le secteur dermatologique chilien."
     }
+  },
+  "dois": {
+    "kaggle": "10.34740/kaggle/dsv/22383536",
+    "huggingface": "10.57967/hf/11688"
   }
 }
